@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Artemisa – Centro de Estética y Tratamientos Capilares</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe8;--card:#fffaf5;--ink:#2b211c;--mute:#6d5e55;--gold:#9a6f2f;--rose:#b3295c;--line:#e3d3c1;--on-accent:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1613;--card:#262019;--ink:#f3e9de;--mute:#b9a999;--gold:#d3a661;--rose:#ee6f9b;--line:#3b3129;--on-accent:#1c1613;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1613;--card:#262019;--ink:#f3e9de;--mute:#b9a999;--gold:#d3a661;--rose:#ee6f9b;--line:#3b3129;--on-accent:#1c1613;color-scheme:dark}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Jost,system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:12px}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.6rem;font-weight:600;letter-spacing:.06em;color:var(--ink);text-decoration:none}
+nav a{color:var(--mute);text-decoration:none;margin-left:16px;font-size:.95rem}
+nav a:hover,nav a:focus-visible{color:var(--gold)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.hero{padding:64px 0 48px}
+.hero h1{font-size:clamp(2.6rem,8vw,4.8rem);font-style:italic;font-weight:500;max-width:14ch}
+.hero p{max-width:46ch;color:var(--mute);font-size:1.1rem;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--gold);color:var(--on-accent);border:0;border-radius:999px;padding:13px 26px;font:500 1rem Jost,sans-serif;text-decoration:none;cursor:pointer}
+.btn.wa{background:#1e8e4f;color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--gold)}
+section{padding:36px 0}
+h2{font-size:2.2rem;margin-bottom:6px}
+.sub{color:var(--mute);margin:0 0 22px}
+.group{margin-top:30px}
+.group h3{font-size:1.5rem;color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.card{display:block;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--ink);text-decoration:none;cursor:pointer;font:inherit}
+.card:hover{border-color:var(--gold)}
+.card b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-weight:600}
+.card span{color:var(--mute);font-size:.92rem}
+.card em{display:block;margin-top:8px;color:var(--rose);font-style:normal;font-size:.9rem}
+.book{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.book form{display:grid;gap:14px;max-width:480px}
+label{display:grid;gap:5px;font-size:.92rem;color:var(--mute)}
+select,input{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:11px}
+.detail{padding:36px 0 20px}
+.back{color:var(--gold);text-decoration:none}
+.detail h1{font-size:clamp(2.2rem,6vw,3.4rem);margin:14px 0 8px}
+.detail .lead{font-size:1.15rem;max-width:56ch}
+.detail ul{padding:0;list-style:none;display:grid;gap:12px;max-width:62ch;margin:22px 0}
+.detail li{padding-left:28px;position:relative}
+.detail li::before{content:"✓";position:absolute;left:0;color:var(--rose);font-weight:500}
+.detail li small{display:block;color:var(--mute);font-size:.92rem}
+.note{color:var(--mute);font-size:.9rem;max-width:56ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:.92rem}
+footer a{color:var(--gold)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#inicio">Artemisa</a>
+<nav><a href="#servicios">Servicios</a><a href="#reservar">Reservar</a><a href="https://www.instagram.com/ar.t.e.m.i.sa/" target="_blank" rel="noopener">Instagram</a></nav></div></header>
+
+<main id="home">
+<div class="wrap">
+<div class="hero">
+<h1>Belleza y bienestar en un solo lugar</h1>
+<p>Centro de estética y tratamientos capilares en Lomas de Zamora. Resultados reales, sin cirugía.</p>
+<a class="btn" href="#reservar">Reservar turno</a>
+</div>
+<section id="servicios"><h2>Servicios</h2><p class="sub">Tocá un servicio para ver más información.</p><div id="groups"></div></section>
+<section id="reservar"><h2>Reservá tu turno</h2><p class="sub">Elegí el servicio y te llevamos a WhatsApp con el mensaje listo.</p>
+<div class="book"><form id="f" onsubmit="return false">
+<label>Servicio<select id="svc"></select></label>
+<label>Tu nombre (opcional)<input id="nm" autocomplete="given-name"></label>
+<label>Fecha de la reserva<input type="date" id="fd"></label>
+<label>Horario preferido (opcional)<input id="when" placeholder="Ej: por la tarde"></label>
+<a class="btn wa" id="wa" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+</form></div></section>
+</div>
+</main>
+
+<main id="det" hidden><div class="wrap detail">
+<a class="back" href="#servicios">← Todos los servicios</a>
+<h1 id="dt"></h1><p class="lead" id="dl"></p>
+<ul id="dp"></ul><p class="note" id="dn"></p>
+<label style="max-width:260px">Fecha de la reserva<input type="date" id="dfd"></label>
+<div class="actions"><a class="btn wa" id="dwa" target="_blank" rel="noopener">Reservar este servicio</a><a class="btn ghost" href="#servicios">Ver otros servicios</a></div>
+</div></main>
+
+<footer><div class="wrap">
+<p><b>Artemisa</b> · Centro de Estética y Tratamientos Capilares · Lomas de Zamora</p>
+<p>Seguinos en <a href="https://www.instagram.com/ar.t.e.m.i.sa/" target="_blank" rel="noopener">Instagram @ar.t.e.m.i.sa</a> · <a id="fwa" target="_blank" rel="noopener">WhatsApp</a></p>
+</div></footer>
+
+<script>
+// WhatsApp de Artemisa (Argentina, Buenos Aires): +54 9 11 7363-4846
+var WA_NUMBER="5491173634846";
+var S=[
+{id:"capilares",g:"Tratamientos capilares y uñas",n:"Tratamientos capilares",s:"Cuidado y salud del cabello.",l:"Tratamientos capilares pensados para cuidar tu cabello en un centro de estética especializado.",p:[["Consultá por el tratamiento ideal para tu tipo de cabello",""]],note:"Escribinos por WhatsApp y te asesoramos según tu caso."},
+{id:"kapping-gel",g:"Tratamientos capilares y uñas",n:"Kapping Gel",s:"Refuerzo para tus uñas.",l:"Kapping Gel para uñas: una capa de gel sobre tu uña natural.",p:[["Consultá por colores y diseños",""]],note:"Pedí tu turno y te contamos los detalles."},
+{id:"semipermanente",g:"Tratamientos capilares y uñas",n:"Esmaltado semipermanente",s:"Color y brillo para tus uñas.",l:"Esmaltado semipermanente para lucir las uñas prolijas.",p:[["Consultá por colores disponibles",""]],note:"Pedí tu turno por WhatsApp."},
+{id:"soft-gel",g:"Tratamientos capilares y uñas",n:"Soft Gel",s:"Uñas con acabado en gel.",l:"Servicio de Soft Gel para uñas.",p:[["Consultá por largos y diseños",""]],note:"Pedí tu turno por WhatsApp."},
+{id:"depilacion",g:"Tratamientos corporales",n:"Depilación definitiva (unisex)",s:"Para mujeres y hombres.",l:"Depilación definitiva con tecnología láser, disponible para todas las personas.",p:[["Unisex","Atendemos a mujeres y hombres."],["Zonas","Consultá por las zonas que querés tratar."]],note:"Te informamos cuántas sesiones necesitás según tu caso."},
+{id:"liposonic",g:"Tratamientos corporales",n:"Liposonic",s:"Tratamiento corporal con ultrasonido.",l:"Liposonic: tratamiento corporal que se realiza con equipo de ultrasonido.",p:[["Tratamiento localizado","Se aplica sobre la zona que quieras trabajar."]],note:"Consultá por WhatsApp para armar tu plan."},
+{id:"maderoterapia",g:"Tratamientos corporales",n:"Maderoterapia",s:"Masaje corporal con instrumentos de madera.",l:"Maderoterapia: técnica de masaje corporal con instrumentos de madera.",p:[["Tratamiento corporal","Consultá por frecuencia y duración."]],note:"Pedí tu turno por WhatsApp."},
+{id:"ultracavitacion",g:"Tratamientos corporales",n:"Ultracavitación + Drenaje linfático",s:"Combinación cada 15 días.",l:"Ultracavitación combinada con drenaje linfático, realizada cada 15 días. Mirá nuestro caso de antes y después a los 5 meses en Instagram.",p:[["Frecuencia","Una sesión cada 15 días."],["Seguimiento","Los cambios se ven con constancia: el caso publicado es de 5 meses."]],note:"Los resultados pueden variar según cada persona."},
+{id:"prp",g:"Estética avanzada",n:"PRP – Plasma rico en plaquetas",s:"Tu propia medicina, para una piel más joven.",l:"El PRP utiliza el plasma de tu propia sangre, rico en plaquetas y factores de crecimiento, para estimular la regeneración celular y mejorar la calidad de tu piel.",p:[["Estimula la producción de colágeno","Mejora la firmeza, elasticidad y densidad de la piel."],["Rejuvenece y revitaliza","Aporta luminosidad y un aspecto más fresco y saludable."],["Atenúa arrugas y líneas de expresión","Suaviza y mejora la textura de la piel."],["Mejora la calidad de la piel","Ayuda a reducir poros dilatados, cicatrices y marcas de acné."],["Fortalece el cabello","Activa los folículos y favorece el crecimiento capilar."],["Regenera tejidos","También se utiliza en cuello, escote, manos y cuerpo."]],note:"Resultados naturales, progresivos y duraderos. Consultá por tu tratamiento personalizado."},
+{id:"hifu",g:"Estética avanzada",n:"HIFU 25D Max",s:"Lifting sin cirugía, en una sola sesión.",l:"Resultados reales, sin cirugía. En Artemisa trabajamos con HIFU 25D Max, la tecnología que está revolucionando la estética.",p:[["Levanta",""],["Reafirma",""],["Redefine",""],["Una sola sesión","Sin tiempo de recuperación."]],note:"Sentite más segura, más firme, más vos. Últimos turnos disponibles en Lomas de Zamora."}
+];
+function wa(t){return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t)}
+function msg(s,nm,w,d){return "Hola Artemisa! "+(nm?"Soy "+nm+". ":"")+"Quiero reservar un turno para: "+s+"."+(d?" Fecha: "+d.split("-").reverse().join("/")+".":"")+(w?" Horario preferido: "+w+".":"")}
+var gs={};S.forEach(function(s){(gs[s.g]=gs[s.g]||[]).push(s)});
+var h="";Object.keys(gs).forEach(function(k){h+='<div class="group"><h3>'+k+'</h3><div class="grid">';gs[k].forEach(function(s){h+='<a class="card" href="#'+s.id+'"><b>'+s.n+'</b><span>'+s.s+'</span><em>Ver más</em></a>'});h+='</div></div>'});
+document.getElementById("groups").innerHTML=h;
+var sel=document.getElementById("svc");
+sel.innerHTML=S.map(function(s){return '<option value="'+s.id+'">'+s.n+'</option>'}).join("");
+function find(id){return S.filter(function(s){return s.id===id})[0]}
+function upd(){var s=find(sel.value);document.getElementById("wa").href=wa(msg(s.n,document.getElementById("nm").value.trim(),document.getElementById("when").value.trim(),document.getElementById("fd").value))}
+document.getElementById("fd").min=document.getElementById("dfd").min=new Date().toISOString().slice(0,10);
+["svc","nm","fd","when"].forEach(function(i){document.getElementById(i).addEventListener("input",upd)});upd();
+document.getElementById("fwa").href=wa("Hola Artemisa! Quisiera hacer una consulta.");
+function route(){var id=location.hash.slice(1),s=find(id);
+if(s){document.getElementById("home").hidden=true;document.getElementById("det").hidden=false;
+document.getElementById("dt").textContent=s.n;document.getElementById("dl").textContent=s.l;
+document.getElementById("dp").innerHTML=s.p.map(function(p){return "<li>"+p[0]+(p[1]?"<small>"+p[1]+"</small>":"")+"</li>"}).join("");
+document.getElementById("dn").textContent=s.note;var ud=function(){document.getElementById("dwa").href=wa(msg(s.n,"","",document.getElementById("dfd").value))};document.getElementById("dfd").oninput=ud;ud();
+document.title=s.n+" – Artemisa";window.scrollTo(0,0);
+}else{document.getElementById("det").hidden=true;document.getElementById("home").hidden=false;document.title="Artemisa – Centro de Estética y Tratamientos Capilares";
+var t=id&&document.getElementById(id);if(t)t.scrollIntoView();else if(!id)window.scrollTo(0,0)}}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
